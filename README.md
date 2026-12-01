@@ -1,5 +1,7 @@
 # Digital Human RAG Agent
 
+[![CI](https://github.com/abhayraj-ai/digital-human-rag-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/digital-human-rag-agent/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-PolyForm_Noncommercial-orange.svg)](LICENSE)
+
 A sophisticated AI-powered application that generates realistic lip-synced videos from character descriptions and scripts. This system combines Large Language Models (LLMs), Stable Diffusion for image generation, text-to-speech synthesis, and SadTalker for video generation to create digital human avatars.
 
 ## Features
@@ -196,4 +198,8 @@ The following directories will be created after running the download script:
 - `SadTalker/checkpoints/` - SadTalker-specific models
 - `SadTalker/gfpgan/` - SadTalker's GFPGAN models
 
-These directories are excluded from version control to keep the repository size manageable. 
+These directories are excluded from version control to keep the repository size manageable.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
